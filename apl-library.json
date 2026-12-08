@@ -1,0 +1,20 @@
+{
+  "name": "mrlee",
+  "package": "mrlee",
+  "version": "1.0.0",
+  "title": "مكتبة mrlee — مكتبة simplekit للغة APL للغة APL",
+  "description": "مكتبة simplekit للغة APL. كلمات عربية للغة APL تلف حزمة simplekit.",
+  "entry": "mrlee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mrlee"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mrlee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mrlee"
+}
