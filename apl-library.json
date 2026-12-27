@@ -1,20 +1,21 @@
 {
- "name": "mrlee",
- "package": "mrlee",
- "version": "1.0.0",
- "title": "مكتبة mrlee للغة APL",
- "description": "مكتبة simplekit للغة APL. كلمات عربية للغة APL تلف حزمة simplekit.",
- "entry": "mrlee_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "mrlee"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "mrlee"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-mrlee"
+  "name": "mrlee",
+  "package": "mrlee",
+  "version": "1.0.0",
+  "title": "مكتبة mrlee للغة APL",
+  "description": "مكتبة simplekit للغة APL. كلمات عربية للغة APL تلف حزمة simplekit. PyYAML (~187 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "mrlee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mrlee",
+    "PyYAML"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mrlee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mrlee"
 }
