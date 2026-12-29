@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mrlee للغة APL
 
 مكتبة simplekit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simplekit`.
